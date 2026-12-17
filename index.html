@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css"/>
+    <script src="script.js" defer></script>
+    <title>Kanban Board</title>
+</head>
+<body>
+    <header class="navbar bg-body-tertiary border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-semibold" href="#">Kanban Board</a>
+        </div>
+    </header>
+
+    <main class="container py-4">
+        <section class="card add-task-card mb-4" aria-labelledby="add-task-heading">
+            <div class="card-body">
+                <h2 class="h5 card-title mb-3" id="add-task-heading">Add a task</h2>
+                <form id="task-form" class="row g-3">
+                    <div class="col-12 col-md-4 md:col-4">
+                        <label class="form-label" for="task-title">Title</label>
+                        <input class="form-control" id="task-title" name="title" type="text" maxlength="120" placeholder="What needs to be done?" required>
+                    </div>
+                    <div class="col-12 col-md-6 md:col-6">
+                        <label class="form-label" for="task-description">Description <span class="text-body-secondary">(optional)</span></label>
+                        <input class="form-control" id="task-description" name="description" type="text" maxlength="300" placeholder="Add a few details">
+                    </div>
+                    <div class="col-12 col-md-2 md:col-2 d-flex align-items-end">
+                        <button class="btn-solid theme-primary w-100" type="submit">Add task</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <div class="row g-4">
+            <section class="col-12 col-md-4 md:col-4" aria-labelledby="todo-heading">
+                <div class="card board-column">
+                    <div class="card-header d-flex align-items-center justify-content-between">
+                        <h2 class="h5 mb-0" id="todo-heading">To Do</h2>
+                        <span class="badge text-bg-secondary" id="todo-count" aria-label="0 tasks">0</span>
+                    </div>
+                    <div class="card-body task-list" id="todo-tasks" aria-live="polite">
+                        <p class="empty-state text-body-secondary mb-0" data-empty-state>No tasks yet.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="col-12 col-md-4 md:col-4" aria-labelledby="in-progress-heading">
+                <div class="card board-column">
+                    <div class="card-header d-flex align-items-center justify-content-between">
+                        <h2 class="h5 mb-0" id="in-progress-heading">In Progress</h2>
+                        <span class="badge text-bg-secondary" id="in-progress-count" aria-label="0 tasks">0</span>
+                    </div>
+                    <div class="card-body task-list" id="in-progress-tasks" aria-live="polite">
+                        <p class="empty-state text-body-secondary mb-0" data-empty-state>No tasks yet.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="col-12 col-md-4 md:col-4" aria-labelledby="done-heading">
+                <div class="card board-column">
+                    <div class="card-header d-flex align-items-center justify-content-between">
+                        <h2 class="h5 mb-0" id="done-heading">Done</h2>
+                        <span class="badge text-bg-secondary" id="done-count" aria-label="0 tasks">0</span>
+                    </div>
+                    <div class="card-body task-list" id="done-tasks" aria-live="polite">
+                        <p class="empty-state text-body-secondary mb-0" data-empty-state>No tasks yet.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+body {
+    min-height: 100vh;
+    background-color: #f5f7fb;
+}
+
+.add-task-card {
+    border: 0;
+    box-shadow: 0 0.25rem 1rem rgb(31 41 55 / 6%);
+}
+
+.board-column {
+    min-height: 15rem;
+    border-color: #e5e9f0;
+}
+
+.board-column > .card-header {
+    min-height: 3.75rem;
+    background-color: #fff;
+}
+
+.task-list {
+    min-height: 10rem;
+}
+
+.task-card {
+    border-color: #e5e9f0;
+    box-shadow: 0 0.125rem 0.375rem rgb(31 41 55 / 5%);
+}
+
+.task-card:last-child {
+    margin-bottom: 0 !important;
+}
